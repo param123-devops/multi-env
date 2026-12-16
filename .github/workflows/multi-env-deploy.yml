@@ -1,0 +1,21 @@
+name: multi_env 
+on:
+  workflow_dispatch: 
+    inputs:
+      environment:
+        default: 'dev'
+        required: true
+        type: choice
+        options:
+          - dev
+          - staging
+          - prod               
+ 
+jobs:
+  greeting:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Greetings
+        run: echo "deployment run on environment : ${{inputs.environment}}"
+           
+          
