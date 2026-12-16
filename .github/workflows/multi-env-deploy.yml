@@ -16,6 +16,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Greetings
-        run: echo "deployment run on environment : ${{inputs.environment}}"
+        run: echo "deployment run on environment ${{inputs.environment}}"
            
           
